@@ -1,0 +1,16 @@
+name: plano_controle
+description: A sample command-line application.
+version: 1.0.0
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ^3.13.1
+
+# Add regular dependencies here.
+dependencies:
+  bcrypt: ^1.2.0
+  mysql1: ^0.21.1
+  pdf: ^3.13.1
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
