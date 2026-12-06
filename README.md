@@ -41,27 +41,29 @@ A interface visual é no **Power BI**, conectado aos dados do sistema, com os pa
 
 ## Tecnologias
 
-- **Dart** — linguagem do projeto (SDK ^3.9.0)
+- **Dart** — linguagem do projeto (SDK 3.9.0)
 - **MySQL** — banco de dados, via pacote `mysql1`
-- **POO** — organização em camadas: modelos, repositórios e serviços
+- **POO** — organização em modelos, repositórios e serviços
 - **Power BI** — relatórios e visualização dos dados
 
 ## Estrutura
 
 ```
 plano_controle_poo/plano_controle/
-├── bin/main.dart            # ponto de entrada: login e menu principal
+├── bin/main.dart          # ponto de entrada: login e menu principal
 ├── lib/
-│   ├── database/            # conexão com o banco de dados
-│   ├── models/              # servico, despesa, pagamento, recebimento, documento, usuario, relatorio
-│   ├── repositories/        # acesso a dados (CRUD)
-│   └── services/            # regras de negócio
+│   ├── database/          # conexão com banco de dados
+│   ├── models/            # servico, despesa, pagamento, recebimento, documento, usuario, relatorio
+│   ├── repositories/      # acesso a dados (CRUD)
+│   └── services/          # regras de negócio
 ├── documentos/
 ├── scripts/
 ├── test/
-├── Dump20261126.sql         # dump do banco de dados MySQL
-├── Power_bi_projeto.pbix    # painel do Power BI
-└── RELATORIO_ANOTACOES.md   # anotações do projeto
+├── database/
+│   └── Dump20261126.sql   # dump do banco de dados MySQL
+├── power-bi/
+│   └── Power_bi_projeto.pbix  # painel do Power BI
+└── RELATORIO_ANOTACOES.md # anotações do projeto
 ```
 
 ## Como rodar
@@ -69,7 +71,7 @@ plano_controle_poo/plano_controle/
 Pré-requisitos: Dart SDK e MySQL.
 
 1. Configure o banco de dados MySQL com o arquivo `Dump20261126.sql`.
-2. Ajuste a conexão em `lib/database/`.
+2. Ajuste as credenciais em `lib/database/`.
 3. Instale as dependências:
 
 ```bash
@@ -84,7 +86,7 @@ dart run
 
 ## Autor
 
-José Luis Torres — Estudante de Ciência da Computação na UNIFEOB.
+José Luís Torres — Estudante de Ciência da Computação na UNIFESO.
 
-- LinkedIn: https://www.linkedin.com/in/josé-luis-torres-345aa3343
+- LinkedIn: https://www.linkedin.com/in/jos%C3%A9-luis-torres-345aa3343
 - GitHub: https://github.com/joswtorres0-hash
