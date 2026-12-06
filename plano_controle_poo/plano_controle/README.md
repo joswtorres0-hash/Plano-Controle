@@ -1,2 +1,3 @@
-A sample command-line application with an entrypoint in `bin/`, library code
-in `lib/`, and example unit test in `test/`.
+# Plano Controle
+
+O README deste projeto está na raiz do repositório: [README.md](https://github.com/joswtorres0-hash/Plano-Controle/blob/main/README.md)
