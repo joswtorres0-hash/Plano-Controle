@@ -50,19 +50,19 @@ A interface visual é no **Power BI**, conectado aos dados do sistema, com os pa
 
 ```
 plano_controle_poo/plano_controle/
-├── bin/main.dart          # ponto de entrada: login e menu principal 
+├── bin/main.dart            # ponto de entrada: login e menu principal
 ├── lib/
-│   ├── database/          # conexão com o banco de dados 
-│   ├── models/            # servico, despesa, pagamento, recebimento, documento, usuario, relatorio 
-│   ├── repositories/      # acesso a dados (CRUD) 
-│   └── services/          # regras de negócio 
+│   ├── database/            # conexão com o banco de dados
+│   ├── models/              # servico, despesa, pagamento, recebimento, documento, usuario, relatorio
+│   ├── repositories/        # acesso a dados (CRUD)
+│   └── services/            # regras de negócio
 ├── documentos/
 ├── scripts/
 ├── test/
 ├── database/
-│   └── Dump20261126.sql   # dump do banco de dados MySQL
+│   └── Dump20261126.sql    # dump do banco de dados MySQL
 ├── power-bi/
-│   └── Power_bi_projeto.pbix  # painel do Power BI
+│   └── Power_bi_projeto.pbix # painel do Power BI
 └── RELATORIO_ANOTACOES.md # anotações do projeto
 ```
 
